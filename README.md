@@ -74,7 +74,7 @@ bash run.sh
 ### 3. Interactive Walkthroughs & Documentation
 - 📖 **Full Technical Solution:** [WRITEUP.md](WRITEUP.md)
 - 📓 **Champion Masterclass Notebook:** [notebooks/misconception_detection_champion_masterclass.ipynb](notebooks/misconception_detection_champion_masterclass.ipynb)
-- 📊 **Interactive Showcase:** [reports/solution_preview.html](reports/solution_preview.html)
+- 📊 **Interactive Showcase:** reports/solution_preview.html ()
 - 🔄 **Asset Recreation Playbook:** [docs/RECREATION_PLAYBOOK.md](docs/RECREATION_PLAYBOOK.md)
 - 📜 **Lifecycle & Retention Policy:** [docs/KAGGLE_PROJECT_LIFECYCLE_AND_RETENTION_POLICY.md](docs/KAGGLE_PROJECT_LIFECYCLE_AND_RETENTION_POLICY.md)
 
