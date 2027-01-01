@@ -50,3 +50,12 @@ kaggle.json
 # OS specific
 .DS_Store
 Thumbs.db
+
+# internal agent files: never publish
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+CREDENTIALS_AUDIT.md
+.claude/
+.agents/
+.cursor/
